@@ -43,3 +43,6 @@ out/
 *.bbli
 *.zip
 *.dzip
+
+### Release output ###
+releases/
