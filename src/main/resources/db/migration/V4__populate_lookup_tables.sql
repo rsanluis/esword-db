@@ -1,6 +1,3 @@
--- liquibase formatted sql
--- changeset codified:populateLookupTables-20230623
-
 -- Insert contents of kjv+ bible into SQLite virtual table BibleFTS
 -- This virtual table will be used for full text searching capabilities using FTS5
 insert into BibleFTS select * from Bible;

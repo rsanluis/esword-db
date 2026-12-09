@@ -1,5 +1,3 @@
--- liquibase formatted sql
--- changeset codified:populateInitialTables-20230623
 INSERT INTO Bible (Book, Chapter, Verse, Scripture) VALUES (1, 1, 1, 'In the beginning<num>H7225</num> God<num>H430</num> created<num>H1254</num> <sup>(</sup><num>H853</num><sup>)</sup> the heaven<num>H8064</num> and the earth.<num>H776</num>');
 INSERT INTO Bible (Book, Chapter, Verse, Scripture) VALUES (1, 1, 2, 'And the earth<num>H776</num> was<num>H1961</num> without form,<num>H8414</num> and void;<num>H922</num> and darkness<num>H2822</num> <i>was</i> upon<num>H5921</num> the face<num>H6440</num> of the deep.<num>H8415</num> And the Spirit<num>H7307</num> of God<num>H430</num> moved<num>H7363</num> upon<num>H5921</num> the face<num>H6440</num> of the waters.<num>H4325</num>');
 INSERT INTO Bible (Book, Chapter, Verse, Scripture) VALUES (1, 1, 3, 'And God<num>H430</num> said,<num>H559</num> Let there be<num>H1961</num> light:<num>H216</num> and there was<num>H1961</num> light.<num>H216</num>');

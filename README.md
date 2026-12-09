@@ -10,7 +10,7 @@ This utility creates an e-Sword database file: **kjv+matches.bbli**
 - Includes WordMatches tables for the entire Bible, Daniel, Revelation, and a combined DanRev (Daniel/Revelation)
 - WordMatches data generation code located within **e-sword-cli**
   - [https://github.com/rsanluis/esword-cli] (https://github.com/rsanluis/esword-cli)
-- Generated using Liquibase
+- Generated using Flyway (migrations in `src/main/resources/db/migration`)
 
 ### Runtime Instructions
 

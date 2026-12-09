@@ -1,6 +1,3 @@
--- liquibase formatted sql
--- changeset codified:createLookupTables-20230623
-
 -- Create virtual table BibleFTS
 create virtual table BibleFTS using FTS5(book,chapter,verse,scripture);
 

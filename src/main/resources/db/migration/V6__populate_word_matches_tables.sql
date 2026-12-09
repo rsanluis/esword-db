@@ -1,6 +1,3 @@
--- liquibase formatted sql
--- changeset codified:populateWordMatchesTables-20230623
-
 INSERT INTO WordMatchesBible (id, word, matches) VALUES (1, 'in', 12674);
 INSERT INTO WordMatchesBible (id, word, matches) VALUES (2, 'the', 64040);
 INSERT INTO WordMatchesBible (id, word, matches) VALUES (3, 'beginning', 106);
